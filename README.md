@@ -31,7 +31,7 @@ App mobile de wellness gamificado. Cada pessoa tem um boneco em pixel art, uma c
 
 ## Roadmap
 
-Fora do MVP: tempo real via WebSocket (depois do lançamento) e integração direta com Garmin (fase futura). O Strava não será integrado, porque os termos dele proíbem exibir dados de um usuário a outros.
+Fora do MVP: tempo real via WebSocket (depois do lançamento), integração direta com Garmin (fase futura) e integração com o Strava, usada apenas para gerar pontuação. A pontuação é pública, mas as atividades que deram origem a ela não são exibidas a outras pessoas.
 
 ## Contato
 
